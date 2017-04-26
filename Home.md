@@ -11,7 +11,7 @@ El proyecto Aguila busca desarrollar un espejo inteligente que combine comodidad
 ## Análisis de Mercado
 En el mercado existen varias soluciones a este problema, pero todos se encuentra dentro del mundo DIY (Do It Yourself), es decir, que solo acceden a estas plataformas aquellas personas interesadas en investigar, programar, compilar y ensamblar su propio dispositivo. La falta de un Espejo Inteligente en el mercado presenta dudas con respecto a las posibles razones por las que ningún modelo se vende al público general, y si este es un modelo de negocios viable.
 
-![Análisis de Mercado](https://ibb.co/b4xwmQ)
+![Análisis de Mercado](https://image.ibb.co/e1Q5fk/analisis_de_mercado.png)
 
 ## Usuario Típico
 El usuario típico del espejo inteligente abarca desde los menos experimentaos con la tecnología, hasta aquellos que trabajan y conviven con ella. Si bien el espejo está orientado a un consumidor final que sabe controlar algunas funcionalidades básicas de las computadoras, utilizar internet y las distintas aplicaciones dentro de un sistema operativo; al tratarse de una herramienta controlable con movimientos del cuerpo, también puede ser muy intuitiva para aquellos que no manejan la tecnología con facilidad.
